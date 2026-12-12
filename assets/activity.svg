@@ -6,13 +6,13 @@
 <text x="40" y="96" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" font-weight="700" fill="#f5a524">BY KIND</text>
 <text x="400" y="96" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="2" font-weight="700" fill="#f5a524">COMMITS BY REPOSITORY</text>
 <text x="40" y="120" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#b6bccb">commits</text>
-<text x="340" y="120" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#eef0f5">518</text>
+<text x="340" y="120" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#eef0f5">519</text>
 <rect x="40" y="130" width="300" height="8" rx="4" fill="#151a24"/>
-<rect x="40" y="130" width="275.5" height="8" rx="4" fill="#f5a524"/>
+<rect x="40" y="130" width="275.6" height="8" rx="4" fill="#f5a524"/>
 <text x="40" y="170" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#b6bccb">pull requests</text>
 <text x="340" y="170" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#eef0f5">46</text>
 <rect x="40" y="180" width="300" height="8" rx="4" fill="#151a24"/>
-<rect x="40" y="180" width="24.5" height="8" rx="4" fill="#f5a524"/>
+<rect x="40" y="180" width="24.4" height="8" rx="4" fill="#f5a524"/>
 <text x="40" y="220" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#b6bccb">code reviews</text>
 <text x="340" y="220" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#eef0f5">0</text>
 <rect x="40" y="230" width="300" height="8" rx="4" fill="#151a24"/>

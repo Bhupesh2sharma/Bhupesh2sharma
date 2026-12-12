@@ -36,8 +36,8 @@
 <rect x="721.0000000000001" y="116" width="38" height="120" rx="6" fill="#f5a524"/>
 <text x="740.0000000000001" y="106" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">162</text>
 <text x="740.0000000000001" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">Nov</text>
-<rect x="787.6666666666667" y="228.59259259259258" width="38" height="7.4074074074074066" rx="6" fill="none" stroke="#f5a524" stroke-dasharray="4 3"/>
-<text x="806.6666666666667" y="218.59259259259258" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">10</text>
+<rect x="787.6666666666667" y="227.85185185185185" width="38" height="8.148148148148147" rx="6" fill="none" stroke="#f5a524" stroke-dasharray="4 3"/>
+<text x="806.6666666666667" y="217.85185185185185" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">11</text>
 <text x="806.6666666666667" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">Dec</text>
 <text x="40" y="294" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8597">contributions per month · dashed: Dec so far</text>
 </svg>
