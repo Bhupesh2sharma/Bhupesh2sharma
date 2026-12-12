@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="164" viewBox="0 0 412 164" role="img" aria-label="himato">
+<rect x="0.5" y="0.5" width="411" height="163" rx="16" fill="#0f1219" stroke="#1f2533"/>
+<text x="24" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="-0.4" fill="#eef0f5">himato</text>
+<path d="M374 38 L384 28 M376 28 H384 V36" stroke="#f5a524" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+<text x="24" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#7d8597">No description yet.</text>
+<circle cx="30" cy="134" r="5" fill="#3178c6"/>
+<text x="42" y="138" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8597">TypeScript · JavaScript · HTML · CSS</text>
+<text x="388" y="138" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8597">★ 0</text>
+</svg>

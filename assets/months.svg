@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-label="Contributions per month">
+<title>Contributions per month</title>
+<rect x="0.5" y="0.5" width="879" height="319" rx="20" fill="#0f1219" stroke="#1f2533"/>
+<text x="40" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.8" fill="#eef0f5">Month by month</text>
+<line x1="40" y1="236" x2="840" y2="236" stroke="#1f2533"/>
+<rect x="54.333333333333336" y="204.14814814814815" width="38" height="31.851851851851855" rx="6" fill="#5c4313"/>
+<text x="73.33333333333334" y="194.14814814814815" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">43</text>
+<text x="73.33333333333334" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">Jan</text>
+<rect x="121" y="221.92592592592592" width="38" height="14.074074074074073" rx="6" fill="#5c4313"/>
+<text x="140" y="211.92592592592592" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">19</text>
+<text x="140" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">Feb</text>
+<rect x="187.66666666666669" y="195.25925925925927" width="38" height="40.74074074074074" rx="6" fill="#5c4313"/>
+<text x="206.66666666666669" y="185.25925925925927" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">55</text>
+<text x="206.66666666666669" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">Mar</text>
+<rect x="254.33333333333334" y="211.55555555555554" width="38" height="24.444444444444443" rx="6" fill="#5c4313"/>
+<text x="273.33333333333337" y="201.55555555555554" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">33</text>
+<text x="273.33333333333337" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">Apr</text>
+<rect x="321" y="212.2962962962963" width="38" height="23.703703703703702" rx="6" fill="#5c4313"/>
+<text x="340" y="202.2962962962963" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">32</text>
+<text x="340" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">May</text>
+<rect x="387.6666666666667" y="206.37037037037038" width="38" height="29.629629629629626" rx="6" fill="#5c4313"/>
+<text x="406.6666666666667" y="196.37037037037038" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">40</text>
+<text x="406.6666666666667" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">Jun</text>
+<rect x="454.3333333333333" y="213.03703703703704" width="38" height="22.962962962962962" rx="6" fill="#5c4313"/>
+<text x="473.3333333333333" y="203.03703703703704" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">31</text>
+<text x="473.3333333333333" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">Jul</text>
+<rect x="521" y="219.7037037037037" width="38" height="16.296296296296294" rx="6" fill="#5c4313"/>
+<text x="540" y="209.7037037037037" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">22</text>
+<text x="540" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">Aug</text>
+<rect x="587.6666666666667" y="210.8148148148148" width="38" height="25.185185185185183" rx="6" fill="#5c4313"/>
+<text x="606.6666666666667" y="200.8148148148148" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">34</text>
+<text x="606.6666666666667" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">Sep</text>
+<rect x="654.3333333333334" y="200.44444444444446" width="38" height="35.55555555555556" rx="6" fill="#5c4313"/>
+<text x="673.3333333333334" y="190.44444444444446" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">48</text>
+<text x="673.3333333333334" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">Oct</text>
+<rect x="721.0000000000001" y="116" width="38" height="120" rx="6" fill="#f5a524"/>
+<text x="740.0000000000001" y="106" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">162</text>
+<text x="740.0000000000001" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">Nov</text>
+<rect x="787.6666666666667" y="229.33333333333334" width="38" height="6.666666666666666" rx="6" fill="none" stroke="#f5a524" stroke-dasharray="4 3"/>
+<text x="806.6666666666667" y="219.33333333333334" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#b6bccb">9</text>
+<text x="806.6666666666667" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#7d8597">Dec</text>
+<text x="40" y="294" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#7d8597">contributions per month · dashed: Dec so far</text>
+</svg>

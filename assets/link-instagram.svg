@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="145" height="44" viewBox="0 0 145 44" role="img" aria-label="Instagram">
+<rect x="0.5" y="0.5" width="144" height="43" rx="12" fill="#151a24" stroke="#1f2533"/>
+<text x="20" y="27" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" fill="#eef0f5">Instagram</text>
+<path d="M115 27 L124 18 M117 18 H124 V25" stroke="#eef0f5" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+</svg>
